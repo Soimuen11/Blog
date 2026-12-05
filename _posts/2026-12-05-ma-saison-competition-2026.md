@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Ma saison de course à pied 2026 : Une augmentation progressive de l'entraînement ?"
-published: false
+published: true
 category: Sport
 tags: [sport, "course à pied"]
 author: Philippe Iannetta
