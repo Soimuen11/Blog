@@ -74,7 +74,7 @@ ongles. Cela vous évitera bien des problèmes.
 
 ## La triforce de la performance
 
-Le deuxième changement majeur n'a, à prime abord, pas de lien avec le sport. Il
+Le deuxième changement majeur n'a, de prime abord, pas de lien avec le sport. Il
 concerne **l'hygiène de vie** en général :
 
 1. Le **sommeil**
@@ -84,7 +84,7 @@ concerne **l'hygiène de vie** en général :
 Tous les sportifs soucieux de leur performance vous le diront : l'entraînement
 seul ne suffit pas. Non, si vous souhaitez être efficace, tant à l'entraînement
 mais aussi le jour J, il faut vous soucier de ce que j'aime appeler la
-"triforce" (yep, comme dans Zelda, mais fermez les yeux, c'est pas du tout du plagia).
+"triforce" (yep, comme dans Zelda, mais fermez les yeux, c'est pas du tout du plagiat).
 
 Cela commence par **dormir correctement**. La plus grosse partie de la récupération
 a lieu en dormant. Si votre sommeil n'est pas de qualité, vous ne récupérerez
@@ -98,7 +98,7 @@ Ensuite vient **l'alimentation**. C'est votre carburant. Je peux vous dire que j
 fractionné lorsque j'ai arrêté de faire du jeûne intermittent le matin... et
 que j'ai commencé à manger réellement ce que je consommais. Je ne parle pas de
 faire attention à chaque gramme de nourriture mais je veille désormais à manger
-de façon suffisamment équilibrer pour avoir l'énergie nécessaire aux efforts
+de façon suffisamment équilibrée pour avoir l'énergie nécessaire aux efforts
 que je demande à mon corps.
 
 Enfin, je m'efforce **d'être raisonnable**. Je ne dis pas que je réussis tous
@@ -106,7 +106,7 @@ les jours... mais je m'y efforce ! Ça signifie que si j'ai une douleur
 anormale, je n'hésite pas à remplacer une séance de qualité par un footing, du
 hometrainer ou du repos complet. Et potentiellement à masser la zone douloureuse et/ou
 me documenter pour m'assurer que ce n'est rien de trop grave qui nécessiterait
-davantage d'attention (une consultation chez le médecin ou l'osthéo). Écouter son corps
+davantage d'attention (une consultation chez le médecin ou l'ostéo). Écouter son corps
 est la clé pour durer. **Nous n'avons qu'un seul corps** et le respecter est
 fondamental, même si l'on a tendance à avoir toujours plus de fourmis dans les
 jambes plus on progresse. 🤣
@@ -141,7 +141,7 @@ Cela m'a causé bien des désagréments (comme des syndromes rotuliens, par
 exemple) et empêché d'exploiter ce potentiel qui me rend si heureux
 aujourd'hui. Et je ne parle pas seulement de performance. J'aime courir, seul
 mais aussi partager ce moment avec d'autres, été comme hiver, et ne pas pouvoir
-courir comme je le voulais toutes ces années étaient une véritable punition.
+courir comme je le voulais toutes ces années était une véritable punition.
 
 Bref, je m'égare. En janvier 2026, après que ce fameux ami que j'ai déjà
 mentionné m'a vendu sa montre connecté, je suis progressivement passé à **2
