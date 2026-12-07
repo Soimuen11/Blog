@@ -178,8 +178,8 @@ soit à Nîmes ou pour courir le Grenoble Ekiden. J'en profite pour les
 remercier. Je trouve ça extraordinaire que les entreprises soutiennent ainsi
 leurs employés, d'autant plus que c'est gagnant-gagnant.
 
-J'ai aussi participé à des formats de compétition différents, par rapport à
-2025. L'an passé, je n'ai couru que des 5km. Cette année, j'ai voulu me tester
+J'ai aussi participé à des formats de compétition différents, par rapport à 2025. 
+L'an passé, je n'ai couru que des 5km. Cette année, j'ai voulu me tester
 plusieurs fois sur 10km (aux championnats départementaux de Moirans, au Nîmes
 Urban Trail et au Grenoble Urban Cross). Je ne me suis pas pour autant entraîné
 spécifiquement pour 10km... mais je fais aussi des sorties longues, donc je
